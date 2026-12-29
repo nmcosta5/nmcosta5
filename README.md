@@ -1,176 +1,201 @@
 <div align="center">
 
-  <a href="https://mercihub.vercel.app/">
-    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&section=header&color=0:0B1020,22:172554,48:312E81,72:0E7490,100:0F766E&text=NZABANA%20MERCI&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20SOFTWARE%20DEVELOPER%20%E2%80%A2%20RWANDA&descSize=17&descAlignY=58&animation=twinkling&stroke=67E8F9&strokeWidth=1" alt="Nzabana Merci — Full Stack Software Developer from Rwanda" />
-  </a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0:7C3AED,50:22D3EE,100:34D399" alt="Gradient accent" />
 
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2600&pause=850&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=I+turn+ideas+into+working+software.;Building+web%2C+desktop+and+interactive+experiences.;React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js+%E2%80%A2+Rust;Curious+by+nature.+A+builder+by+choice." alt="Animated developer tagline" />
-  </a>
+# NZABANA MERCI
 
-  <p>
-    <a href="https://mercihub.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://github.com/nmcosta5?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
-    <a href="https://github.com/nmcosta5?tab=stars"><img src="https://img.shields.io/badge/STARRED-Interests-0E7490?style=for-the-badge&logo=github&logoColor=white" alt="Starred repositories" /></a>
-  </p>
+### Full Stack Software Developer · Rwanda 🇷🇼
 
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=nmcosta5&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views" />
-    <img src="https://img.shields.io/github/followers/nmcosta5?label=FOLLOWERS&style=flat-square&color=0891B2&logo=github" alt="GitHub followers" />
-    <img src="https://img.shields.io/badge/BASED%20IN-RWANDA%20🇷🇼-059669?style=flat-square" alt="Based in Rwanda" />
-  </p>
+*I build thoughtful software for the web, desktop, and interactive experiences.*
 
-  <p><sub>SCROLL · EXPLORE · OPEN THE SECTIONS · CHECK OUT THE BUILDS</sub></p>
+<a href="https://mercihub.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20my%20work-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://github.com/nmcosta5?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-Explore-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
+<a href="https://github.com/nmcosta5?tab=followers"><img src="https://img.shields.io/badge/GITHUB-Follow-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=700&height=35&lines=Turning+ideas+into+useful+software.;Web+%2F+Desktop+%2F+Interactive+Experiences;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Rust;Always+learning.+Always+building." alt="Developer focus"/>
+
+<img src="https://komarev.com/ghpvc/?username=nmcosta5&style=flat-square&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 👋 Hey, I'm Merci
-
-I'm **Nzabana Merci**, a software developer from **Rwanda** 🇷🇼. I graduated in Software Development from **Giheke TSS in 2026** and I'm currently continuing my IT studies at **RP Tumba College**.
-
-I enjoy building useful digital products across the web and desktop — combining solid engineering with thoughtful interfaces. I'm especially interested in full-stack development, native desktop software, AI-powered tools, interactive experiences and gaming.
-
-<details>
-  <summary><strong>More about me</strong> — interests, approach and goals</summary>
-
-  - 💻 I like taking an idea from a rough concept to a working product.
-  - 🎨 I care about clean UI, responsive layouts, motion and user experience.
-  - ⚙️ I enjoy exploring both frontend development and backend architecture.
-  - 🦀 I'm interested in Rust and lightweight native desktop applications.
-  - 🤖 I experiment with AI integrations and local-first tools.
-  - 🎮 Outside development, I enjoy gaming and interactive technology.
-  - 🎯 My goal is to keep improving as a full-stack developer and ship software that people find genuinely useful.
-
-</details>
-
-## 🧭 Explore
-
-<div align="center">
-
-| [About](#-hey-im-merci) | [Projects](#-selected-projects) | [Tech stack](#-technology-stack) | [GitHub activity](#-github-activity) |
-|:---:|:---:|:---:|:---:|
-
-</div>
-
-## 🚀 Selected projects
-
-These are public repositories from my GitHub. Open a project to explore its source, documentation and progress.
-
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🪟 MyNotch</h3>
-      A Windows desktop companion with a native-first direction, focused on useful desktop interactions and a lightweight architecture.
-      <br/><br/>
-      <a href="https://github.com/nmcosta5/mynotch"><img src="https://img.shields.io/badge/OPEN%20PROJECT-181717?style=for-the-badge&logo=github" alt="Open MyNotch"/></a>
-      <br/><sub>Rust · Tauri 2 · React · TypeScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>▶️ Merci Player</h3>
-      A Windows media player for local audio and video, with a media library, playlists, playback queue and detailed player controls.
-      <br/><br/>
-      <a href="https://github.com/nmcosta5/Media-Player"><img src="https://img.shields.io/badge/OPEN%20PROJECT-181717?style=for-the-badge&logo=github" alt="Open Merci Player"/></a>
-      <br/><sub>Electron · React · TypeScript · Vite</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🏎️ APEX RUN</h3>
-      A browser-based 3D arcade racing game with vehicle physics, traffic, nitro, keyboard and touch controls.
-      <br/><br/>
-      <a href="https://github.com/nmcosta5/cargame"><img src="https://img.shields.io/badge/OPEN%20PROJECT-181717?style=for-the-badge&logo=github" alt="Open APEX RUN"/></a>
-      <br/><sub>React · Three.js · React Three Fiber · Rapier · Vite</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Developer Portfolio</h3>
-      My personal portfolio: a place for selected work, skills, background and experiments in interface design.
-      <br/><br/>
-      <a href="https://mercihub.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-Explore-7C3AED?style=for-the-badge&logo=vercel" alt="Open portfolio"/></a>
-      <a href="https://github.com/nmcosta5/3dportfolio"><img src="https://img.shields.io/badge/SOURCE-181717?style=for-the-badge&logo=github" alt="Portfolio source"/></a>
-      <br/><sub>React · TypeScript · Vite · CSS</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💸 Expense Tracker System</h3>
-      A personal finance project focused on recording expenses, organizing budgets and making spending easier to understand.
-      <br/><br/>
-      <a href="https://github.com/nmcosta5/expense-tracker-system"><img src="https://img.shields.io/badge/OPEN%20PROJECT-181717?style=for-the-badge&logo=github" alt="Open Expense Tracker"/></a>
-      <br/><sub>Software design · Data management</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 More experiments</h3>
-      I also work on smaller prototypes, games, learning projects and experiments. Browse the full public repository list to see what I'm exploring.
-      <br/><br/>
-      <a href="https://github.com/nmcosta5?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20ALL%20REPOSITORIES-181717?style=for-the-badge&logo=github" alt="Browse all repositories"/></a>
-      <br/><sub>Experiments · Learning · Building</sub>
-    </td>
-  </tr>
+<tr>
+<td width="58%" valign="top">
+
+## 01 / A little about me
+
+Hey, I'm **Merci** — a software developer from Rwanda.
+
+I graduated in Software Development from **Giheke TSS (2026)** and I'm continuing my IT studies at **RP Tumba College**.
+
+I enjoy turning ideas into practical products: from responsive web applications to desktop tools and interactive experiments. I care about clean interfaces, maintainable code, and software that feels good to use.
+
+**Currently interested in**
+- Full-stack web development
+- Native-feeling desktop applications
+- Rust, Tauri and system-level integrations
+- AI-powered and local-first tools
+- 3D experiences and game development
+
+</td>
+<td width="42%" valign="top">
+
+## 02 / My approach
+
+| Principle | What it means |
+|:--|:--|
+| **Build** | Make useful things, not just demos |
+| **Refine** | Sweat the details in the experience |
+| **Explore** | Learn across the stack |
+| **Ship** | Turn experiments into real projects |
+
+<br/>
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=nmcosta5&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA&text_color=E6EDF3&rank_icon=github" alt="GitHub overview"/>
+
+</td>
+</tr>
 </table>
 
-## 🧰 Technology stack
+## 03 / Selected work
 
-<details open>
-  <summary><strong>Frontend development</strong></summary>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,vite&perline=7" alt="JavaScript, TypeScript, React, HTML, CSS, Tailwind and Vite"/>
-  <br/>
-  JavaScript · TypeScript · React · HTML5 · CSS3 · Tailwind CSS · Vite · Responsive UI
-</details>
+A few projects that represent what I enjoy building. Explore the repositories for source code, implementation details, and progress.
 
-<details>
-  <summary><strong>Backend and data</strong></summary>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,postgres,supabase&perline=6" alt="Node.js, Express, MySQL, MongoDB, PostgreSQL and Supabase"/>
-  <br/>
-  Node.js · REST APIs · MySQL · MongoDB · PostgreSQL · Supabase
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<details>
-  <summary><strong>Desktop, systems and mobile</strong></summary>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=rust,tauri,electron,kotlin,androidstudio&perline=5" alt="Rust, Tauri, Electron, Kotlin and Android Studio"/>
-  <br/>
-  Rust · Tauri · Electron · Kotlin · Android Studio
-</details>
+### 🪟 MyNotch
 
-<details>
-  <summary><strong>Tools and creative technology</strong></summary>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,threejs&perline=6" alt="Git, GitHub, VS Code, Figma, Vercel and Three.js"/>
-  <br/>
-  Git · GitHub · VS Code · Figma · Vercel · Three.js · React Three Fiber · GSAP
-</details>
+**A desktop companion for Windows**
 
-## 📈 GitHub activity
+A lightweight, native-first desktop experience focused on useful system interactions and a polished workflow.
+
+**Rust · Tauri 2 · React · TypeScript**
+
+<a href="https://github.com/nmcosta5/mynotch">↗ View repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ▶ Merci Player
+
+**A media player for Windows**
+
+A desktop media experience for local audio and video, with library management, playlists, queue handling, and playback controls.
+
+**Electron · React · TypeScript · Vite**
+
+<a href="https://github.com/nmcosta5/Media-Player">↗ View repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏎️ APEX RUN
+
+**3D arcade highway racing**
+
+A browser-based racing experiment featuring traffic, vehicle physics, nitro, and keyboard/touch controls.
+
+**React · Three.js · React Three Fiber · Rapier**
+
+<a href="https://github.com/nmcosta5/cargame">↗ View repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ✦ Personal Portfolio
+
+**My home on the web**
+
+A personal space for selected work, experiments, skills, and the ideas I'm exploring through software and interface design.
+
+**React · TypeScript · Vite · CSS**
+
+<a href="https://mercihub.vercel.app/">↗ Visit live portfolio</a> · <a href="https://github.com/nmcosta5/3dportfolio">Source code</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 Expense Tracker
+
+**Personal finance management**
+
+A project focused on recording expenses, organizing financial data, and making spending easier to understand.
+
+<a href="https://github.com/nmcosta5/expense-tracker-system">↗ View repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⌁ More experiments
+
+Games, prototypes, learning projects, and other things in progress.
+
+<a href="https://github.com/nmcosta5?tab=repositories">↗ Browse all public repositories</a>
+
+</td>
+</tr>
+</table>
+
+## 04 / Technology
 
 <div align="center">
-  <a href="https://github.com/nmcosta5">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nmcosta5&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B7CFF&icon_color=36D6B0&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
-  </a>
-  <a href="https://github.com/nmcosta5">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nmcosta5&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=36D6B0&text_color=E6EDF3" alt="Most used languages"/>
-  </a>
-  <br/>
-  <img width="90%" src="https://streak-stats.demolab.com?user=nmcosta5&hide_border=true&background=0D1117&ring=8B7CFF&fire=FF9B70&currStreakLabel=36D6B0&sideLabels=8B7CFF&dates=9AA4B2&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+
+**FRONTEND**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,html,css,tailwind,vite&theme=dark" alt="JavaScript, TypeScript, React, HTML, CSS, Tailwind and Vite"/>
+
+**BACKEND & DATA**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb,supabase&theme=dark" alt="Node.js, Express, MySQL, MongoDB and Supabase"/>
+
+**DESKTOP & SYSTEMS**
+
+<img src="https://skillicons.dev/icons?i=rust,tauri,electron,kotlin,androidstudio&theme=dark" alt="Rust, Tauri, Electron, Kotlin and Android Studio"/>
+
+**TOOLS & CREATIVE TECH**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,threejs&theme=dark" alt="Git, GitHub, VS Code, Figma, Vercel and Three.js"/>
+
 </div>
 
-<sub>GitHub widgets are community-hosted and may be cached or temporarily unavailable. Language statistics reflect repository contents, not a ranking of skill level.</sub>
-
-## 🤝 Connect & collaborate
+## 05 / GitHub activity
 
 <div align="center">
 
-  <a href="https://github.com/nmcosta5"><img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
-  <a href="https://mercihub.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-See%20what%20I%20build-7C3AED?style=for-the-badge&logo=vercel" alt="Portfolio"/></a>
+<a href="https://github.com/nmcosta5">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nmcosta5&show_icons=true&hide_border=true&bg_color=0D1117&title_color=67E8F9&icon_color=A78BFA&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/nmcosta5">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nmcosta5&layout=compact&langs_count=7&hide_border=true&bg_color=0D1117&title_color=67E8F9&text_color=E6EDF3" alt="Most used languages"/>
+</a>
 
-  <p>Open to learning, collaboration and building useful things with other people.</p>
+<img width="90%" src="https://streak-stats.demolab.com?user=nmcosta5&hide_border=true&background=0D1117&ring=8B7CFF&fire=22D3EE&currStreakLabel=67E8F9&sideLabels=A78BFA&dates=9AA4B2&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak"/>
 
-  <br/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:0B1020,25:312E81,65:0E7490,100:0F766E&animation=twinkling" alt="Animated footer"/>
+<sub>Stats and language cards are generated by community-hosted services and may occasionally be unavailable. Language share reflects repository contents, not proficiency.</sub>
 
-  <sub><b>BUILD WITH PURPOSE · KEEP LEARNING · SHIP OFTEN</b></sub>
+</div>
+
+## 06 / Let's connect
+
+<div align="center">
+
+I'm always glad to connect with people who enjoy learning, building, and sharing ideas.
+
+<a href="https://github.com/nmcosta5"><img src="https://img.shields.io/badge/GitHub-nmcosta5-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://mercihub.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mercihub.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,50:312E81,100:0E7490" alt="Footer accent"/>
+
+**BUILD WITH PURPOSE · KEEP LEARNING · SHIP OFTEN**
 
 </div>
