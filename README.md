@@ -112,11 +112,12 @@ I care about clean user experiences, thoughtful design, practical problem-solvin
       <br/><sub>Electron · React · TypeScript · Vite</sub>
     </td>
     <td width="50%">
-      <h3>💰 Expense Tracker</h3>
-      A practical project focused on tracking expenses and making financial information easier to manage.
+      <h3>🪟 MyNotch</h3>
+      A free, native-feeling Windows productivity notch and desktop companion built with Rust, Tauri 2 and React.
       <br/><br/>
-      <a href="https://github.com/nmcosta5?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-Find%20the%20project-6C63FF?style=for-the-badge&logo=github" alt="Find Expense Tracker repository"/></a>
-      <br/><sub>React · TypeScript</sub>
+      <a href="https://github.com/nmcosta5/mynotch"><img src="https://img.shields.io/badge/SOURCE-GitHub-222222?style=for-the-badge&logo=github" alt="MyNotch source"/></a>
+      <a href="https://github.com/nmcosta5/mynotch/actions/workflows/build-windows.yml"><img src="https://img.shields.io/github/actions/workflow/status/nmcosta5/mynotch/build-windows.yml?style=for-the-badge&label=BUILD&logo=github" alt="MyNotch build status"/></a>
+      <br/><sub>Rust · Tauri 2 · React · TypeScript</sub>
     </td>
   </tr>
 </table>
@@ -225,6 +226,20 @@ I care about clean user experiences, thoughtful design, practical problem-solvin
 </div>
 
 <sub>Statistics are provided by community-hosted services and may be cached or temporarily unavailable. Private contribution details depend on GitHub privacy settings and widget support.</sub>
+
+## 🏅 Achievements
+
+<div align="center">
+
+  <a href="https://github.com/nmcosta5?tab=achievements"><img src="https://img.shields.io/badge/PULL%20SHARK-BRONZE%20%C3%972-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pull Shark achievement"/></a>
+  <a href="https://github.com/nmcosta5?tab=achievements"><img src="https://img.shields.io/badge/YOLO-MERGED%20WITHOUT%20REVIEW-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub YOLO achievement"/></a>
+  <a href="https://github.com/nmcosta5?tab=achievements"><img src="https://img.shields.io/badge/QUICKDRAW-EARNED-F43F5E?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Quickdraw achievement"/></a>
+
+  <br/><br/>
+
+  <sub>Earned on GitHub — see the <a href="https://github.com/nmcosta5?tab=achievements">achievements tab</a> for the full collection.</sub>
+
+</div>
 
 ## 🌐 Find me online
 
