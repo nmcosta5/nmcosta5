@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&section=header&color=0:111827,18:312E81,42:6D28D9,68:0891B2,100:059669&text=NZABANA%20MERCI&fontSize=76&fontColor=FFFFFF&fontAlignY=39&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20DIGITAL%20CREATOR%20%E2%80%A2%20RWANDA&descSize=17&descAlignY=58&animation=fadeIn&stroke=FFFFFF&strokeWidth=1" alt="Nzabana Merci — Software Developer from Rwanda" />
+  <a href="https://mercihub.vercel.app/" title="Explore MerciHub — my portfolio"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=300&section=header&color=0:0B1020,25:172554,55:312E81,78:0E7490,100:0F766E&text=NZABANA%20MERCI&fontSize=78&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20DIGITAL%20CREATOR%20%E2%80%A2%20RWANDA&descSize=17&descAlignY=57&animation=twinkling&stroke=67E8F9&strokeWidth=1" alt="Animated interactive header — Nzabana Merci, Software Developer from Rwanda" /></a>
 
   <br/>
 
